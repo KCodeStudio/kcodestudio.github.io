@@ -204,6 +204,9 @@ const tapAndLearn = {
 <p>The privacy button opens this website in your browser. The browser then connects to the website as described below.</p>` },
     { id: "device", title: "Settings saved on the device", html: `
 <p>The game saves whether speech and feedback sounds are enabled in its private app storage so it can remember those choices the next time it opens. The settings stay there until you clear the app's storage in Android settings or uninstall the app. K-Code Studio does not receive these settings.</p>` },
+    { id: "planned-purchases", title: "Planned one-time purchase", html: `
+<p>A future Android version is planned to offer an optional one-time purchase through Google Play. It would unlock additional learning categories. The purchase option is planned for the parent area, with a maths question before the Google Play purchase dialog opens.</p>
+<p>These features are not available in the version covered by this policy. We will update this policy before releasing a version that offers the purchase, with details about how it handles purchase data.</p>` },
     { id: "support", title: "Contacting support", html: B.support },
     { id: "legal", title: "Legal bases", html: `
 <p>We store and read the audio preferences on the device to provide the settings you choose (§ 25(2) no. 2 TDDDG). We handle support requests and serve this website on the basis of our legitimate interests in responding to inquiries and providing a secure website (Art. 6(1)(f) GDPR).</p>` },
