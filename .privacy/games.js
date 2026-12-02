@@ -24,7 +24,7 @@ const penguin = {
 <p>This privacy policy covers this website and Penguin to the Moon, an English-language Android game designed primarily for children aged 9 and older, including children under 13. Parents and guardians can read here how the game handles children&#x27;s data. The game does not ask for a date of birth or age group and does not verify players&#x27; ages.</p>
 <p>Beginning with version 108 (0.48.16), the game has no player accounts, sign-in or online leaderboards. Scores and reached heights are kept as local records on your device and are not submitted to an online ranking service. Earlier versions used Google Play Games as described in {ref:section-10}. The game has no chat or purchases with real money. Points, equipment and skins are virtual game progress.</p>
 <p>A future game is covered by this policy only after it is identified here and any different data practices are described. Website hosting and support are explained separately from in-game processing.</p>
-<p>Other K-Code Studio games are not covered by this policy. They have their own privacy policies because their advertising and consent setup is different: ${all
+<p>Other K-Code Studio games have their own privacy policies: ${all
       .filter((o) => o.slug !== g.slug)
       .map((o) => `<a href="${o.file}">${o.name} Privacy Policy</a>`)
       .join(", ")}.</p>` },
@@ -184,4 +184,32 @@ ${B.umpAdsCommon(g)}` },
   ],
 };
 
-module.exports = [penguin, floatstone, vinora];
+const tapAndLearn = {
+  slug: "tap-and-learn",
+  name: "Tap and Learn",
+  file: "tap-and-learn/privacy.html",
+  url: "https://kcodestudio.github.io/tap-and-learn/privacy.html",
+  updated: "2 December 2026",
+  title: "Tap and Learn Privacy Policy · K-Code Studio",
+  description: "Privacy policy for Tap and Learn, an Android learning game for young children.",
+  icon: "icon.png",
+  eyebrow: "TAP AND LEARN",
+  intro: "How Tap and Learn handles data.",
+  covered: "Tap and Learn (Android)",
+  uses: "For children aged 1 to 6 · offline play · no ads · audio settings saved on the device",
+  sections: [
+    { id: "who", title: "Who is responsible", html: B.who },
+    { id: "game", title: "The game and children's privacy", html: `
+<p>Tap and Learn is an Android learning game for children aged 1 to 6. The game can be played offline. It has no user accounts, advertising, analytics or in-app purchases. The game does not ask for a name, date of birth or contact details, and it does not send game activity to K-Code Studio. The spoken words are prerecorded and the game does not use a microphone.</p>
+<p>The privacy button opens this website in your browser. The browser then connects to the website as described below.</p>` },
+    { id: "device", title: "Settings saved on the device", html: `
+<p>The game saves whether speech and feedback sounds are enabled in its private app storage so it can remember those choices the next time it opens. The settings stay there until you clear the app's storage in Android settings or uninstall the app. K-Code Studio does not receive these settings.</p>` },
+    { id: "support", title: "Contacting support", html: B.support },
+    { id: "legal", title: "Legal bases", html: `
+<p>We store and read the audio preferences on the device to provide the settings you choose (§ 25(2) no. 2 TDDDG). We handle support requests and serve this website on the basis of our legitimate interests in responding to inquiries and providing a secure website (Art. 6(1)(f) GDPR).</p>` },
+    { id: "rights", title: "Your privacy rights", html: B.rightsTail },
+    { id: "website", title: "This website", html: B.website },
+  ],
+};
+
+module.exports = [penguin, floatstone, vinora, tapAndLearn];
