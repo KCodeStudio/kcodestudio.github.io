@@ -8,7 +8,7 @@ module.exports = {
   name: "our games",
   file: "privacy/index.html",
   url: "https://kcodestudio.github.io/privacy/",
-  updated: "22 November 2026",
+  updated: "5 December 2026",
   title: "Privacy · K-Code Studio",
   description: "Privacy at K-Code Studio: how our website works and the privacy policy of each of our Android games.",
   studioIcon: true,
@@ -23,7 +23,7 @@ module.exports = {
 <ul class="policy-games">${all
   .map((o) => `<li><a href="${o.file}">${o.name} Privacy Policy</a><p>${o.uses}</p></li>`)
   .join("")}</ul>
-<p>None of our games has user accounts of its own, in-app purchases or analytics of its own, and K-Code Studio does not run a server that receives data from the games.</p>` },
+  <p>Our games do not have user accounts or analytics of their own, and K-Code Studio does not run a game-data server. Tap and Learn offers an optional one-time purchase through Google Play. Each game's policy explains the services and data processing relevant to that game.</p>` },
     { id: "who", title: "Who is responsible", html: B.who },
     { id: "support", title: "Contacting support", html: B.support },
     { id: "rights", title: "Your rights", html: () => `

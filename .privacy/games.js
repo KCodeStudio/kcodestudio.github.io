@@ -189,27 +189,31 @@ const tapAndLearn = {
   name: "Tap and Learn",
   file: "tap-and-learn/privacy.html",
   url: "https://kcodestudio.github.io/tap-and-learn/privacy.html",
-  updated: "2 December 2026",
-  title: "Tap and Learn Privacy Policy · K-Code Studio",
+  updated: "5 December 2026",
+  title: "Tap and Learn Privacy Policy - K-Code Studio",
   description: "Privacy policy for Tap and Learn, an Android learning game for young children.",
   icon: "icon.png",
   eyebrow: "TAP AND LEARN",
   intro: "How Tap and Learn handles data.",
   covered: "Tap and Learn (Android)",
-  uses: "For children aged 1 to 6 · offline play · no ads · audio settings saved on the device",
+  uses: "For children aged 1 to 6. Offline play, no ads, optional one-time purchase through Google Play.",
   sections: [
     { id: "who", title: "Who is responsible", html: B.who },
     { id: "game", title: "The game and children's privacy", html: `
-<p>Tap and Learn is an Android learning game for children aged 1 to 6. The game can be played offline. It has no user accounts, advertising, analytics or in-app purchases. The game does not ask for a name, date of birth or contact details, and it does not send game activity to K-Code Studio. The spoken words are prerecorded and the game does not use a microphone.</p>
+<p>Tap and Learn is an Android learning game for children aged 1 to 6. The learning games and prerecorded audio can be used offline. The app has no user accounts, advertising, social features or gameplay analytics. It does not ask children for a name, date of birth or contact details, does not send game activity to K-Code Studio and does not use a microphone.</p>
+<p>The app offers an optional permanent full-version purchase through Google Play in the parent area. A local maths question is shown before opening the purchase dialog. The answer is not stored or transmitted.</p>
 <p>The privacy button opens this website in your browser. The browser then connects to the website as described below.</p>` },
-    { id: "device", title: "Settings saved on the device", html: `
-<p>The game saves whether speech and feedback sounds are enabled in its private app storage so it can remember those choices the next time it opens. The settings stay there until you clear the app's storage in Android settings or uninstall the app. K-Code Studio does not receive these settings.</p>` },
-    { id: "planned-purchases", title: "Planned one-time purchase", html: `
-<p>A future Android version is planned to offer an optional one-time purchase through Google Play. It would unlock additional learning categories. The purchase option is planned for the parent area, with a maths question before the Google Play purchase dialog opens.</p>
-<p>These features are not available in the version covered by this policy. We will update this policy before releasing a version that offers the purchase, with details about how it handles purchase data.</p>` },
+    { id: "device", title: "Information saved on the device", html: `
+<p>The app saves your choices for spoken words, sound effects and spoken praise in private app storage. It also stores a yes/no flag indicating whether the full version has been confirmed, so previously unlocked content can remain available offline. It does not store a purchase token or payment-card details in that file. K-Code Studio does not receive these local files.</p>
+<p>These files remain until you clear the app's storage or uninstall the app. Deleting local files does not cancel a Google Play purchase or delete Google's transaction records. An existing purchase can be restored using the same Google Play account.</p>` },
+    { id: "purchases", title: "Google Play purchases and restoration", html: `
+<p>The optional full version unlocks additional categories through a one-time Google Play purchase. It is not a subscription. Google Play handles the purchase account, payment, receipts and refunds under its own terms and privacy policy. The game does not receive your credit-card number, bank details or Google account password.</p>
+<p>The app uses the Google Play Billing Library to request product details and the localised price, check existing purchases, start a purchase and acknowledge a completed purchase. It checks ownership when billing connects, when returning to the app and when you choose to restore a purchase. These checks require Google Play and a network connection, and can occur without starting a new purchase.</p>
+<p>For this purpose, Google Play supplies purchase information such as the product ID, package name, purchase token, purchase state and acknowledgement state. The app processes this information in memory to confirm and restore access; it does not send it to a K-Code Studio server or write purchase tokens to its saved settings. Only the confirmed-access flag described above is retained locally. A pending or declined payment does not unlock the full version.</p>
+<p>Google processes purchase transactions and technical information needed to operate, secure and support its Play services according to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://play.google.com/intl/en_us/about/play-terms/">Google Play Terms of Service</a>. Google determines the retention periods for its records. Purchase information may also be available to K-Code Studio through Google's merchant tools when managing an order, refund or support request. The game does not operate a separate purchase-validation server.</p>` },
     { id: "support", title: "Contacting support", html: B.support },
     { id: "legal", title: "Legal bases", html: `
-<p>We store and read the audio preferences on the device to provide the settings you choose (§ 25(2) no. 2 TDDDG). We handle support requests and serve this website on the basis of our legitimate interests in responding to inquiries and providing a secure website (Art. 6(1)(f) GDPR).</p>` },
+<p>We store and read the audio preferences and confirmed-access flag to provide the settings and purchased access you request (§ 25(2) no. 2 TDDDG). Purchase and entitlement processing is necessary to provide and restore purchased content (Art. 6(1)(b) GDPR). We handle support requests and serve this website on the basis of our legitimate interests in responding to inquiries and providing a secure website (Art. 6(1)(f) GDPR). Google's processing is described in its own privacy information.</p>` },
     { id: "rights", title: "Your privacy rights", html: B.rightsTail },
     { id: "website", title: "This website", html: B.website },
   ],
