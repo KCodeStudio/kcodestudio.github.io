@@ -1,0 +1,7 @@
+/* Local additions to the shared studio document layout. No external fonts or scripts. */
+.document-intro h1{font-size:clamp(28px,5vw,52px);overflow-wrap:anywhere;letter-spacing:-.04em}
+.policy-grid aside a{overflow-wrap:anywhere}
+.policy-content h2{overflow-wrap:anywhere}
+footer nav{flex-wrap:wrap;justify-content:flex-end;max-width:560px}
+@media(max-width:620px){.site-header nav{gap:12px}.site-header nav a:last-child{display:inline}footer nav{justify-content:flex-start}.policy-grid aside nav{gap:12px 20px}}
+@media print{.site-header,.back-link,.policy-grid aside,footer,.skip{display:none}.document-intro{padding:0 0 20px}.document-intro h1{font-size:28px}.policy-grid{display:block}.policy-summary{margin-bottom:20px}main{max-width:none;padding:0}.policy-grid article section{break-inside:avoid}a{color:inherit}}
